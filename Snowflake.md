@@ -71,10 +71,14 @@ SELECT SYSTEM$PIPE_STATUS('my_snowpipe');
 SELECT * FROM TABLE(INFORMATION_SCHEMA.COPY_HISTORY(
     TABLE_NAME=>'MY_TABLE',
     START_TIME=> DATEADD(HOURS, -1, CURRENT_TIMESTAMP())));
+
+
 Here are some additional notes:
 •	Replace 'your-bucket-name/path/to/data/', 'your_aws_key_id', and 'your_aws_secret_key' with your actual S3 and AWS credentials.
 •	For better security, consider using Snowflake's storage integration feature instead of directly providing AWS credentials.
 •	The table structure (my_table) should match your actual data schema.
 •	The file format (my_csv_format) should match your actual file format in S3.
 •	Snowpipe will automatically ingest new files as they are added to the specified S3 path.
+
+
 This setup creates a Snowpipe that will automatically load data into your Snowflake table whenever new files are added to the specified S3 bucket. The process is near real-time, typically with only a few minutes of latency.
