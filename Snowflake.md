@@ -1,0 +1,58 @@
+Certainly! I'll provide you with an example of how to set up and use Snowpipe to automatically load data from Amazon S3 into Snowflake. This process involves several steps, including SQL commands in Snowflake and some AWS configuration. Here's a step-by-step guide:
+1.	First, let's create a table in Snowflake to receive the data:
+-- Create the target table
+CREATE OR REPLACE TABLE my_table (
+    id INT,
+    name STRING,
+    email STRING,
+    created_at TIMESTAMP_NTZ
+);
+2.	Next, create a file format that matches your data in S3:
+-- Create a file format for CSV files
+CREATE OR REPLACE FILE FORMAT my_csv_format
+    TYPE = CSV
+    FIELD_DELIMITER = ','
+    SKIP_HEADER = 1
+    NULL_IF = ('NULL', 'null')
+    EMPTY_FIELD_AS_NULL = TRUE;
+3.	Create a stage that points to your S3 bucket:
+-- Create an external stage
+CREATE OR REPLACE STAGE my_s3_stage
+    URL = 's3://your-bucket-name/path/to/data/'
+    CREDENTIALS = (AWS_KEY_ID = 'your_aws_key_id' AWS_SECRET_KEY = 'your_aws_secret_key')
+    FILE_FORMAT = my_csv_format;
+4.	Create a pipe to automatically ingest data:
+-- Create a Snowpipe
+CREATE OR REPLACE PIPE my_snowpipe
+    AUTO_INGEST = TRUE
+    AS
+    COPY INTO my_table
+    FROM @my_s3_stage
+    FILE_FORMAT = my_csv_format;
+5.	Retrieve the SQS queue ARN for the pipe:
+SHOW PIPES;
+Look for the notification_channel column in the output. This is the SQS queue ARN you'll need for the next step.
+6.	In AWS, set up an S3 event notification: 
+o	Go to your S3 bucket
+o	Under Properties, find Event Notifications
+o	Create a new notification
+o	Choose the event type (typically "All object create events")
+o	Set the destination to the SQS queue ARN you got from Snowflake
+7.	To manually load existing files in the stage, you can use:
+-- Load any existing files
+ALTER PIPE my_snowpipe REFRESH;
+8.	To monitor the pipe's operation:
+-- Check pipe status
+SELECT SYSTEM$PIPE_STATUS('my_snowpipe');
+
+-- View copy history
+SELECT * FROM TABLE(INFORMATION_SCHEMA.COPY_HISTORY(
+    TABLE_NAME=>'MY_TABLE',
+    START_TIME=> DATEADD(HOURS, -1, CURRENT_TIMESTAMP())));
+Here are some additional notes:
+•	Replace 'your-bucket-name/path/to/data/', 'your_aws_key_id', and 'your_aws_secret_key' with your actual S3 and AWS credentials.
+•	For better security, consider using Snowflake's storage integration feature instead of directly providing AWS credentials.
+•	The table structure (my_table) should match your actual data schema.
+•	The file format (my_csv_format) should match your actual file format in S3.
+•	Snowpipe will automatically ingest new files as they are added to the specified S3 path.
+This setup creates a Snowpipe that will automatically load data into your Snowflake table whenever new files are added to the specified S3 bucket. The process is near real-time, typically with only a few minutes of latency.
