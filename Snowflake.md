@@ -8,6 +8,9 @@ CREATE OR REPLACE TABLE my_table (
     email STRING,
     created_at TIMESTAMP_NTZ
 );
+
+
+
 2.	Next, create a file format that matches your data in S3:
 -- Create a file format for CSV files
 CREATE OR REPLACE FILE FORMAT my_csv_format
@@ -16,12 +19,19 @@ CREATE OR REPLACE FILE FORMAT my_csv_format
     SKIP_HEADER = 1
     NULL_IF = ('NULL', 'null')
     EMPTY_FIELD_AS_NULL = TRUE;
+
+
+
 3.	Create a stage that points to your S3 bucket:
 -- Create an external stage
 CREATE OR REPLACE STAGE my_s3_stage
     URL = 's3://your-bucket-name/path/to/data/'
     CREDENTIALS = (AWS_KEY_ID = 'your_aws_key_id' AWS_SECRET_KEY = 'your_aws_secret_key')
     FILE_FORMAT = my_csv_format;
+
+
+
+
 4.	Create a pipe to automatically ingest data:
 -- Create a Snowpipe
 CREATE OR REPLACE PIPE my_snowpipe
@@ -30,18 +40,29 @@ CREATE OR REPLACE PIPE my_snowpipe
     COPY INTO my_table
     FROM @my_s3_stage
     FILE_FORMAT = my_csv_format;
+
+
+
 5.	Retrieve the SQS queue ARN for the pipe:
 SHOW PIPES;
 Look for the notification_channel column in the output. This is the SQS queue ARN you'll need for the next step.
+
+
 6.	In AWS, set up an S3 event notification: 
 o	Go to your S3 bucket
 o	Under Properties, find Event Notifications
 o	Create a new notification
 o	Choose the event type (typically "All object create events")
 o	Set the destination to the SQS queue ARN you got from Snowflake
+
+
+
 7.	To manually load existing files in the stage, you can use:
 -- Load any existing files
 ALTER PIPE my_snowpipe REFRESH;
+
+
+
 8.	To monitor the pipe's operation:
 -- Check pipe status
 SELECT SYSTEM$PIPE_STATUS('my_snowpipe');
