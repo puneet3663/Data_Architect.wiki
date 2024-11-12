@@ -1,5 +1,6 @@
 Certainly! I'll provide you with an example of how to set up and use Snowpipe to automatically load data from Amazon S3 into Snowflake. This process involves several steps, including SQL commands in Snowflake and some AWS configuration. Here's a step-by-step guide:
 1.	First, let's create a table in Snowflake to receive the data:
+
 -- Create the target table
 CREATE OR REPLACE TABLE my_table (
     id INT,
