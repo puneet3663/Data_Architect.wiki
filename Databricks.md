@@ -28,7 +28,7 @@ There are 3 sections in databricks:-
  
 
 
- 
+ ![image](https://github.com/user-attachments/assets/c9d2c6db-4923-4b04-a0ed-d4855f763f54)
 
  
 
