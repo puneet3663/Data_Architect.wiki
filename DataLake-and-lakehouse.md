@@ -1,0 +1,39 @@
+<img width="299" alt="image" src="https://github.com/user-attachments/assets/b4cea36e-0dc1-4343-a45f-c2b74d0ccc7d">
+<img width="244" alt="image" src="https://github.com/user-attachments/assets/88c35b46-0787-4094-b8da-b37ad6cb2241">
+
+<img width="563" alt="image" src="https://github.com/user-attachments/assets/5fe1735e-3622-4df1-ada5-accf149a6c8a">
+
+why lake house comes into the picture? bec earlier, it was like 
+
+<img width="732" alt="image" src="https://github.com/user-attachments/assets/85afacd7-49f3-432f-ba29-f6a51e115978">
+
+Now if data scientist wants to query both data lake and data warehouse together, then 
+
+store structured data into data lake is technically possible.
+
+Challenges:-
+
+<img width="490" alt="image" src="https://github.com/user-attachments/assets/d1604831-813c-426a-b80d-351bcd46161b">
+
+# Data lakes are not natively designed to store streaming data
+
+ACID is also important for warehouse:-
+
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/5784148b-9fea-462c-97ca-3ecfb5f5b171">
+
+# Data lake does not provide gurantee on Data Lake
+
+Also, does not have native SQL engine capabilities.
+
+# **Here comes Data Lakehouse**
+
+Dakehouse was given by Databricks company.
+
+<img width="937" alt="image" src="https://github.com/user-attachments/assets/d66432a9-c831-461f-ae76-141540a20962">
+
+3 main components are there in each datalake house:
+
+* Delta Lake
+* SQL engine
+* Data Catalog
+
