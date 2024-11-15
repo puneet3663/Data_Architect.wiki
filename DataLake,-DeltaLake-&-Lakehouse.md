@@ -51,3 +51,4 @@ Delta Lake maintain all transaction logs written to data lake.
 
 <img width="990" alt="image" src="https://github.com/user-attachments/assets/e669fd38-87c4-453d-88da-b0db6a7856b5">
 
+Need to learn the course from where left - "data-architecture-for-data-scientists"
