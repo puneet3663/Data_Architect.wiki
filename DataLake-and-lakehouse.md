@@ -43,3 +43,11 @@ Delta Lake maintain all transaction logs written to data lake.
 
 <img width="952" alt="image" src="https://github.com/user-attachments/assets/f48013af-b3c1-4554-9f13-3ed041c58029">
 
+# Data Mesh
+
+<img width="552" alt="image" src="https://github.com/user-attachments/assets/2059ce50-bf75-4a27-b8b8-038a19497a70">
+
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/98cf620f-fb12-4801-990a-008d62f1ebcc">
+
+<img width="990" alt="image" src="https://github.com/user-attachments/assets/e669fd38-87c4-453d-88da-b0db6a7856b5">
+
