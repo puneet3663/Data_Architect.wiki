@@ -265,6 +265,36 @@ Purge at the end will remove data from the stage once the table is loaded.
 
 ![image](https://github.com/user-attachments/assets/5055c277-f59b-4f0e-8b5a-739bbeaba78e)
 
+![image](https://github.com/user-attachments/assets/6fefadaf-194c-44fa-bf7c-106f3ce4f522)
+![image](https://github.com/user-attachments/assets/dd4cbd9b-e760-4b8a-b6f7-473b3534a7d8)
+![image](https://github.com/user-attachments/assets/0716181d-5ac7-44a3-9be3-81fcce41ae81)
+![image](https://github.com/user-attachments/assets/00ba21e8-d6f1-4f46-986b-7e9c5110ce05)
+Copy command allows only copy from stage to table.
+![image](https://github.com/user-attachments/assets/20671262-64ee-4676-8903-767fe18aa2de)
+
+![image](https://github.com/user-attachments/assets/ef3240fb-5c57-45fd-a059-1dff192cad4b)
+
+Unloading the data
+![image](https://github.com/user-attachments/assets/d7b7718d-0904-4058-968e-e4f94fc25876)
+
+![image](https://github.com/user-attachments/assets/3b4209c2-0702-4f3a-8ed9-7cfbab312639)
+
+![image](https://github.com/user-attachments/assets/24238658-0333-43ff-8d0a-0dd9539d8dd2)
+
+Above, multiple folders are created because of PARTITION BY column defined above.
+
+![image](https://github.com/user-attachments/assets/21316a82-58e6-428e-b328-a4bf3f42a612)
+
+![image](https://github.com/user-attachments/assets/8c19400c-3242-4303-a27c-bab3ef00b0a5)
+![image](https://github.com/user-attachments/assets/079c0b87-369c-4db1-91fc-fec4acb23545)
+![image](https://github.com/user-attachments/assets/29e6a77b-9097-404c-a13d-848b839fa3b2)
+![image](https://github.com/user-attachments/assets/fcce525b-d2c6-4c43-9924-b1de1d443ad8)
+![image](https://github.com/user-attachments/assets/a5fdb68b-674d-430e-9cf8-ab9b5baaf246)
+![image](https://github.com/user-attachments/assets/1604edd9-102f-4451-9773-d17851602b2e)
+![image](https://github.com/user-attachments/assets/ed88be27-1f09-46cf-97ed-3ecf71f26ff2)
+![image](https://github.com/user-attachments/assets/326570ba-ca42-46be-b614-7b871e22e501)
+![image](https://github.com/user-attachments/assets/196ab5fc-fd8e-4e08-b53a-09c659bce1b6)
+
 
 
 
