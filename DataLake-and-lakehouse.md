@@ -37,3 +37,9 @@ Dakehouse was given by Databricks company.
 * SQL engine
 * Data Catalog
 
+Delta Lake maintain all transaction logs written to data lake.
+
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/755c1250-f152-4362-b59b-d35bb969c477">
+
+<img width="952" alt="image" src="https://github.com/user-attachments/assets/f48013af-b3c1-4554-9f13-3ed041c58029">
+
