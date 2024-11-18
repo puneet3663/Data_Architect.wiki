@@ -58,3 +58,43 @@ Data denormalization is the process of combining normalized tables to reduce the
 
 Data federation is a method of integrating data from multiple sources into a unified view without physically moving the data. It allows querying and analysis across heterogeneous data sources as if they were a single database.
 
+How do you handle data versioning in a database system?
+
+Data versioning can be managed by adding version numbers to records, using timestamp fields to track changes, implementing change data capture (CDC) mechanisms, and creating historical tables to store previous versions of records.
+
+
+What are **materialized views**, and how are they used?
+
+Materialized views are database objects that **physically store** a query's result. They improve query performance by precomputing and storing complex query results, reducing the need to execute the original query repeatedly.
+
+
+**What is a star schema, and how does it differ from a snowflake schema?**
+
+A star schema is a type of database schema used in data warehousing where a central fact table is connected to multiple dimension tables. A snowflake schema is a more normalized form where dimension tables are further split into related tables. 
+
+**Star schemas are simpler** and perform better for read operations, while snowflake schemas **save storage space and maintain data integrity.**
+
+**How do you approach database performance tuning?**
+
+Database performance tuning involves optimizing queries and indexing strategies, monitoring and managing database workloads, configuring hardware and database parameters, regularly updating statistics, executing maintenance tasks, and analyzing and improving schema design.
+
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/0d4c5d59-a7bf-4a35-b620-c90f891f8278">
+
+**How would you handle large datasets and ensure performance optimization?**
+
+Handling large datasets involves using indexing, partitioning, parallel processing, in-memory databases, and optimizing queries to ensure efficient data retrieval and performance.
+
+**How do you design a high-availability database system?**
+
+Designing a high-availability database involves using techniques like clustering, replication, load balancing, and failover mechanisms to ensure continuous operation and minimal downtime.
+
+**What is data governance, and why is it important?**
+
+Data governance refers to the management of data availability, usability, integrity, and security in an organization. It is important because it guarantees data is accurate, consistent, and used responsibly.
+
+**Explain the CAP theorem**
+
+The CAP theorem states that a distributed database system can only achieve two out of the following three properties simultaneously: **consistency, availability, and partition tolerance**. 
+
+Consistency means that every read receives the most recent write, availability ensures that every request gets a response, and partition tolerance allows the system to continue operating despite network partitions.
+
