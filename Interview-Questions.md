@@ -172,7 +172,7 @@ As shown in the following diagram, different groups of users can be assigned sep
 
 <img width="587" alt="image" src="https://github.com/user-attachments/assets/fef5e07a-73d9-4903-a613-01e166742e44">
 
-Redshift vs. Snowflake: A Comparative Analysis
+**Redshift vs. Snowflake: A Comparative Analysis**
 
 Redshift and Snowflake are both powerful cloud-based data warehouses designed to handle large-scale data analytics. However, they differ in several key areas:   
 
@@ -215,3 +215,41 @@ Budget: Redshift can be more cost-effective for steady-state workloads, while Sn
 Technical Expertise: Redshift requires more technical expertise to optimize performance, while Snowflake is more user-friendly.
 Integration Needs: If you're heavily invested in the AWS ecosystem, Redshift may be a good choice. If you need to integrate with a variety of data sources and tools, Snowflake offers more flexibility.
 
+**Explain stages in Snowflake.**
+Stages are locations in Snowflake where data is stored, and staging is the process of uploading data into a stage. Data that needs to be loaded or stored within Snowflake is stored either elsewhere in the other cloud regions like in AWS (Amazon Web Service) S3, GCP (Google Cloud Platform), or Azure, or is stored internally within Snowflake. When data is stored in another cloud region, this is known as an external stage; when it is stored inside a snowflake, it is known as an internal stage. Internal stages can be further categorized as follows: 
+
+User stages: Each of these stages pertains to a specific user, so they'll be assigned to every user by default for storing files.
+Table stages: Each of these stages pertains to a specific database table, so they'll be assigned to every table by default.
+Internal named stages: Compared to the user or table stages, these stages offer a greater degree of flexibility. As these are some of the Snowflake objects, all operations that can be performed on objects can also be performed on internally named stages. These stages must be created manually and we can specify file formats when creating these stages
+
+**Explain Snowpipe.**
+In simple terms, Snowpipe is a continuous data ingestion service provided by Snowflake that loads files within minutes as soon as they are added to a stage and submitted for ingestion. Therefore, you can load data from files in micro-batches (organizing data into small groups/matches), allowing users to access the data within minutes (very less response time), rather than manually running COPY statements on a schedule to load large batches. By loading the data into micro-batches, Snowpipe makes it easier to analyze it. Snowpipe uses a combination of filenames and file checksums to ensure that only new data is processed.  
+
+Advantages of Snowpipe -
+
+By eliminating roadblocks, Snowpipe facilitates real-time analytics.
+It is cost-effective.
+It is simple to use.
+There is no management required.
+It provides flexibility, resilience, and so on
+
+**In Snowflake, how are data and information secured?**
+
+Snowflake automatically encrypts the data that it contains using a managed key.
+Snowflake is based on Transport Layer Security (TLS) to ensure data security between customers and servers.
+Depending on your cloud region, you can select a geographic location to store your data
+
+**Yes, Snowflake is an [ETL]**(Extract, Transform, and Load) tool, since it is performed in three steps, including:
+
+![image](https://github.com/user-attachments/assets/fce8e942-8301-4dfe-b893-aa6f9acd7500)
+
+The data is extracted from the source and saved in data files in a variety of formats including JSON, CSV, XML, and more.
+Loads data into a stage, either internal (Snowflake managed location) or external (Microsoft Azure, Amazon S3 bucket, Google Cloud).
+The COPY INTO command is used to copy data into the Snowflake database
+
+What do you mean by Horizontal and Vertical Scaling?
+
+![image](https://github.com/user-attachments/assets/ecaab904-8dec-4ab0-818c-65900eca8507)
+
+Horizontal Scaling: Horizontal scaling increases concurrency by scaling horizontally. As your customer base grows, you can use auto-scaling to increase the number of virtual warehouses, enabling you to respond instantly to additional queries.
+Vertical Scaling: Vertical scaling involves increasing the processing power (e.g. CPU, RAM) of an existing machine. It generally involves scaling that can reduce processing time. Consider choosing a larger virtual warehouse-size if you want to optimize your workload and make it run faster.
