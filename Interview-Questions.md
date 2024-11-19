@@ -1,3 +1,35 @@
+# Spark Interview Questions
+
+**Dynamic DataFrames in AWS Glue**
+
+Dynamic DataFrames are a data structure in AWS Glue that offer flexibility and adaptability when dealing with complex and diverse data sources. Unlike traditional DataFrames, which require a predefined schema, Dynamic DataFrames can handle data with varying structures and types. This makes them ideal for ETL (Extract, Transform, Load) processes involving unstructured or semi-structured data.   
+
+Key Characteristics of Dynamic DataFrames:
+
+Schema-on-Read: Dynamic DataFrames infer the schema of the data at runtime, making them suitable for data sources with evolving structures.
+Self-Describing Records: Each record in a Dynamic DataFrame is self-describing, containing information about its schema.   
+Flexible Data Handling: They can handle a wide range of data types, including nested structures, arrays, and maps.
+Built-in Transformations: AWS Glue provides a rich set of built-in transformations to manipulate and clean Dynamic DataFrames.   
+Integration with Spark: Dynamic DataFrames can be seamlessly integrated with Apache Spark for advanced data processing and analysis.
+Use Cases for Dynamic DataFrames:
+
+ETL Processes: Extracting, transforming, and loading data from various sources, such as S3, databases, and APIs.   
+Data Cleaning and Preparation: Handling missing values, inconsistent data types, and other data quality issues.   
+Data Enrichment: Joining data from multiple sources to create a comprehensive dataset.   
+Data Transformation: Applying complex transformations, such as filtering, aggregation, and pivoting.   
+Machine Learning: Preparing data for machine learning models, including feature engineering and data normalization.   
+How to Use Dynamic DataFrames in AWS Glue:
+
+Create a Glue Job: Define the ETL process using the AWS Glue Data Catalog and Spark APIs.   
+Read Data: Use the DynamicFrameReader to read data from various sources, such as S3, databases, and APIs.
+Transform Data: Apply transformations using built-in functions and custom Python code.   
+Write Data: Use the DynamicFrameWriter to write the transformed data to target destinations, such as S3, databases, or other data stores.
+By leveraging the power of Dynamic DataFrames, you can efficiently handle complex data scenarios and streamline your ETL processes in AWS Glue.
+
+
+
+Sources and related content
+
 
 
 # Data Architect
@@ -293,4 +325,15 @@ As soon as the defined/specific period of time (data retention period) expires, 
 **What is Data Retention Period in Snowflake?**
 The data retention period is a critical component of Snowflake Time Travel. When data in a table is modified, such as when data is deleted or objects containing data are removed, Snowflake preserves the state of that data before it was updated. Data retention specifies how many days historical data will be preserved, enabling Time Travel operations (SELECT, CREATE, CLONE, UNDROP, etc.) to be performed on it.  
 
-All Snowflake accounts have a default retention period of 1 day (24 hours). By default, the data retention period for standard objectives is 1 day, while for enterprise editions and higher accounts, it is** 0 to 90 days**
+All Snowflake accounts have a default retention period of 1 day (24 hours). By default, the data retention period for standard objectives is 1 day, while for enterprise editions and higher accounts, it is **0 to 90 days**
+
+**Explain what is fail-safe.**
+Snowflake offers a default 7-day period during which historical data can be retrieved as a fail-safe feature. Following the expiration of the Time Travel data retention period, the fail-safe default period begins. Data recovery through fail-safe is performed under best-effort conditions, and only after all other recovery options have been exhausted. Snowflake may use it to recover data that has been lost or damaged due to extreme operational failures. It may take several hours to several days for Fail-safe to complete data recovery
+
+**Can you explain how Snowflake differs from AWS (Amazon Web Service)?**
+Cloud-based data warehouse platforms like Snowflake and Amazon Redshift provide excellent performance, scalability, and business intelligence tools. In terms of core functionality, both platforms provide similar capabilities, such as relational management, security, scalability, cost efficiency, etc. There are, however, several differences between them, such as pricing, user experience and deployment options. 
+
+There is no maintenance required with Snowflake as it is a complete SaaS (Software as a Service) offering. In contrast, AWS Redshift clusters require manual maintenance.
+The Snowflake security model uses always-on encryption to enforce strict security checks, while Redshift uses a flexible, customizable approach.
+Storage and computation in Snowflake are completely independent, meaning the storage costs are approximately the same as those in S3. In contrast, AWS bypasses this problem with a Red Shift spectrum and lets you query data that is directly available in S3. Despite this, it is not flawless like Snowflake
+
