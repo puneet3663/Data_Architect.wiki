@@ -1,5 +1,8 @@
 # Spark Interview Questions
 
+<img width="457" alt="image" src="https://github.com/user-attachments/assets/d507ae08-869b-4d31-9116-4ad2ae5aee32">
+
+
 **Dynamic DataFrames in AWS Glue**
 
 Dynamic DataFrames are a data structure in AWS Glue that offer flexibility and adaptability when dealing with complex and diverse data sources. Unlike traditional DataFrames, which require a predefined schema, Dynamic DataFrames can handle data with varying structures and types. This makes them ideal for ETL (Extract, Transform, Load) processes involving unstructured or semi-structured data.   
@@ -26,9 +29,20 @@ Transform Data: Apply transformations using built-in functions and custom Python
 Write Data: Use the DynamicFrameWriter to write the transformed data to target destinations, such as S3, databases, or other data stores.
 By leveraging the power of Dynamic DataFrames, you can efficiently handle complex data scenarios and streamline your ETL processes in AWS Glue.
 
+**is dynamic data frame available in pyspark ?**
 
+No, Dynamic DataFrames are not a native concept in PySpark. They are primarily associated with AWS Glue, a fully managed ETL service that builds on Apache Spark.   
 
-Sources and related content
+While PySpark DataFrames provide a powerful and flexible way to work with structured and semi-structured data, they do not have the same level of schema flexibility as Dynamic DataFrames. PySpark DataFrames require a predefined schema, which can sometimes limit their adaptability to data with varying structures.
+
+However, you can achieve some degree of dynamic behavior in PySpark DataFrames by:
+
+Inferring Schema: Using the **inferSchema()** method, you can let PySpark automatically infer the schema from the data.
+StructType: You can create custom StructTypes to define complex schemas dynamically.   
+Dynamic Column Creation: You can dynamically create new columns using functions like withColumn and select.
+UDFs: You can use User-Defined Functions (UDFs) to apply custom logic to your data, including dynamic transformations.   
+While these techniques can provide some flexibility, they may not fully replicate the capabilities of Dynamic DataFrames. If you require the advanced features and flexibility of Dynamic DataFrames, you may need to consider using AWS Glue
+
 
 
 
@@ -336,4 +350,45 @@ Cloud-based data warehouse platforms like Snowflake and Amazon Redshift provide 
 There is no maintenance required with Snowflake as it is a complete SaaS (Software as a Service) offering. In contrast, AWS Redshift clusters require manual maintenance.
 The Snowflake security model uses always-on encryption to enforce strict security checks, while Redshift uses a flexible, customizable approach.
 Storage and computation in Snowflake are completely independent, meaning the storage costs are approximately the same as those in S3. In contrast, AWS bypasses this problem with a Red Shift spectrum and lets you query data that is directly available in S3. Despite this, it is not flawless like Snowflake
+
+**Explain how data compression works in Snowflake and write its advantages.**
+An important aspect of data compression is the encoding, restructuring, or other modifications necessary to minimize its size. As soon as we input data into Snowflake, it is systematically compacted (compressed). Compressing and storing the data in Snowflake is achieved through modern data compression algorithms.** What makes snowflake so great is that it charges customers by the size of their data after compression, not by the exact data**. 
+
+Snowflake Compression has the following advantages: 
+
+1. Compression lowers storage costs compared with original cloud storage.
+2. On-disk caches do not incur storage costs.
+3. In general, data sharing and cloning involve no storage expenses
+
+**Explain Snowflake caching and write its type.**
+Consider an example where a query takes 15 minutes to run or execute. Now, if you were to repeat the same query with the same frequently used data, later on, you would be doing the same work and wasting resources.
+Alternatively, Snowflake caches (stores) the results of each query you run, so whenever a new query is submitted, it checks if a matching query already exists, and if it did, it uses the cached results rather than running the new query again. Due to Snowflake's ability to fetch the results directly from the cache, query times are greatly reduced. 
+
+Types of Caching in Snowflake 
+
+Query Results Caching: It stores the results of all queries executed in the past 24 hours.
+Local Disk Caching: It is used to store data used or required for performing SQL queries.  It is often referred to as
+Remote Disk Cache: It holds results for long-term use.
+The following diagram visualizes the levels at which Snowflake caches data and results for subsequent use
+
+![image](https://github.com/user-attachments/assets/637ea98a-ba37-4ee8-a524-4f0de88c6bd8)
+
+![image](https://github.com/user-attachments/assets/68f761d7-5393-4cc2-bdf2-699896ba6353)
+
+**What do you mean by zero-copy cloning in Snowflake?**
+Zero-copy cloning is one of the great features of Snowflake. It basically allows you to duplicate the source object without making a physical copy of it or adding additional storage costs to it. A snapshot of the data in a source object is taken when a clone (cloned object) is created, and it is made available to the cloned object. Cloned objects are independent of the source object and are therefore writable, and any changes made to either object are not reflected in the other. The keyword CLONE allows you to copy tables, schemas, databases without actually copying any data. 
+
+Zero copy cloning syntax in Snowflake
+
+In order to clone an entire production database for development purposes:
+
+<img width="498" alt="image" src="https://github.com/user-attachments/assets/7fab3abf-0253-4d6d-a014-729155a39df9">
+
+**Explain what do you mean by data shares in Snowflake?**
+Data sharing via Snowflake allows organizations to share data quickly and securely between Snowflake accounts. Database objects that are shared between snowflake accounts are only readable and can't be changed or modified. The three types of sharing are as follows: 
+
+* Data sharing between management units 
+* Data sharing between functional units 
+* Sharing data between geographically dispersed areas.
+
 
