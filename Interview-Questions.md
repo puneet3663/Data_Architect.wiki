@@ -6,6 +6,8 @@
 
 **Shuffle joins** involve redistributing both DataFrames across nodes based on the join key. That’s necessary for large datasets but requires more resources.
 
+**Dynamic DataFrame**
+
 <img width="457" alt="image" src="https://github.com/user-attachments/assets/d507ae08-869b-4d31-9116-4ad2ae5aee32">
 
 
