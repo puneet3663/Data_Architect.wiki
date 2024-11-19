@@ -282,3 +282,15 @@ Star Schema: A star schema typically consists of one fact table and several asso
 
 Snowflake Schema: In a snowflake schema, the center has a fact table, which is associated with a number of dimension tables. Those dimension tables are in turn associated with other dimension tables. Snowflake schemas provide fully normalized data structures. Separate dimensional tables are used for the various levels of hierarchy (city > country > region).
 
+**Explain what is Snowflake Time travel and Data Retention Period.**
+Time travel is a Snowflake feature that gives you access to historical data present in the Snowflake data warehouse. For example, suppose you accidentally delete a table named Employee. Using time travel, **it is possible to go back five minutes in time to retrieve the data you lost**. Data that has been altered or deleted can be accessed via Snowflake Time Travel at any point within a defined period. It is capable of performing the following tasks within a specific/defined period of time: 
+
+Analyzing data manipulations and usage over a specified period of time.
+Restoring data-related objects (tables, schemas, and databases) that are accidentally lost (dropped)/
+Backup and duplication of data (clones) at or before specific points in the past.
+As soon as the defined/specific period of time (data retention period) expires, the data moves into Snowflake Fail-safe and these actions/tasks cannot be performed. .
+
+**What is Data Retention Period in Snowflake?**
+The data retention period is a critical component of Snowflake Time Travel. When data in a table is modified, such as when data is deleted or objects containing data are removed, Snowflake preserves the state of that data before it was updated. Data retention specifies how many days historical data will be preserved, enabling Time Travel operations (SELECT, CREATE, CLONE, UNDROP, etc.) to be performed on it.  
+
+All Snowflake accounts have a default retention period of 1 day (24 hours). By default, the data retention period for standard objectives is 1 day, while for enterprise editions and higher accounts, it is** 0 to 90 days**
