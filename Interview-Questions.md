@@ -105,9 +105,19 @@ Dynamic Column Creation: You can dynamically create new columns using functions 
 UDFs: You can use User-Defined Functions (UDFs) to apply custom logic to your data, including dynamic transformations.   
 While these techniques can provide some flexibility, they may not fully replicate the capabilities of Dynamic DataFrames. If you require the advanced features and flexibility of Dynamic DataFrames, you may need to consider using AWS Glue
 
+** What are DStreams?**
+Discretized Streams (DStreams) are the fundamental abstraction in Spark Streaming and a continuous stream of data. They’re built on RDDs (Resilient Distributed Datasets), meaning they benefit from Spark's fault tolerance and scalability. 
+
+Users can apply transformations on DStreams to create new DStreams
+
+How can you manage **skewed data in Spark?**
+_The best strategies to manage skewed data in Spark include: _
+* Salting keys to break up large partitions
+* Using custom partitioning to distribute data more evenly.
+* Using broadcast joins to avoid shuffling large datasets
 
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------
 # Data Architect
 
 Data Modeling interview questions - TBD
