@@ -1,4 +1,4 @@
-# Spark Interview Questions
+# Spark
 
 **Spark Performance**
 
@@ -239,7 +239,7 @@ Techniques include indexing key columns to speed up search operations, simplifyi
 
 Additionally, ensuring that statistics are up-to-date helps the query optimizer make better decisions. Sometimes, rewriting the query to use more efficient operations or leveraging database-specific features can also significantly improve performance.
 
-# Snowflake Interview Questions
+# Snowflake
 
 What is Snowflake? 
 Snowflake is basically a SaaS (Software as a service is a cloud-based method of providing software to users.) based data warehouse (DWH) platform that is built on the top of AWS ([Amazon Web Services](https://www.interviewbit.com/aws-interview-questions/)), Microsoft Azure, and Google Cloud infrastructures to provide companies with flexible, scalable storage solutions while also hosting BI (Business Intelligence) solutions. It serves as a centralized platform for data management, data lakes, data engineering, data applications development, data science, and secure sharing and consumption of real-time and shared data. Providing a centralized system to consolidate all data, Snowflake revolutionized the data warehousing industry. With Snowflake, you can simplify data warehouse management without sacrificing features.
