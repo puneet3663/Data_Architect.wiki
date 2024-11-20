@@ -1,6 +1,6 @@
 # Spark Interview Questions
 
-**Compare broadcast joins and shuffle joins in Spark.**
+## **Spark Performance**
 
 **Broadcast joins** involve sending a small DataFrame to all nodes in the cluster to join with a larger DataFrame. This is ideal for small-to-medium sized datasets. 
 
