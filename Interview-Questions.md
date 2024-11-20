@@ -1,10 +1,65 @@
 # Spark Interview Questions
 
-## **Spark Performance**
+**Spark Performance**
+
+**Top 10 Steps to Increase PySpark Performance**
+
+PySpark, while powerful, can sometimes be performance-intensive, especially when dealing with large datasets. Here are 10 essential tips to optimize your PySpark applications:
+
+**_Optimize Data Serialization:_**
+* Use Parquet or ORC formats for efficient data storage and retrieval.
+* Consider using Snappy or LZ4 compression for better storage efficiency.
+* Adjust the compression level based on your specific use case.
+
+_**Leverage Data Partitioning:**_
+* Partition your data based on relevant columns to improve parallel processing.
+* Choose a partitioning strategy that aligns with your query patterns.
+
+_**Utilize Caching:**_
+* Cache frequently accessed DataFrames or RDDs to avoid redundant computations.
+* Use cache() or persist() methods to store data in memory or disk.
+
+_**Employ Vectorized Operations:**_
+_**Use vectorized operations provided by PySpark SQL to significantly improve performance.**_
+_**Vectorized operations are more efficient than row-wise operations.**_
+
+_**Tune Spark Configuration:**_
+* Adjust Spark configuration parameters like spark.executor.memory, spark.driver.memory, and spark.executor.cores to match your cluster resources and workload.
+* Experiment with different settings to find the optimal configuration.
+
+_**Consider Using Pandas UDFs:**_
+* For complex data manipulations, Pandas UDFs can be more efficient than traditional UDFs.
+* However, use them judiciously as they can introduce serialization overhead.
+
+_**Optimize Data Transformations:**_
+* Minimize unnecessary data transformations and filter operations.
+* Use efficient data filtering and aggregation techniques.
+
+Profile Your Application:
+
+Use tools like Spark's built-in profiling or third-party profilers to identify performance bottlenecks.
+Focus on optimizing the most time-consuming operations.
+Choose the Right Execution Engine:
+
+Select the appropriate execution engine (Spark SQL, DataFrame, or RDD) based on your specific use case.
+Consider the trade-offs between performance and flexibility.
+Explore Advanced Optimization Techniques:
+
+Experiment with techniques like adaptive query execution, dynamic resource allocation, and machine learning-based optimization.
+These advanced techniques can provide significant performance gains in specific scenarios
+
 
 **Broadcast joins** involve sending a small DataFrame to all nodes in the cluster to join with a larger DataFrame. This is ideal for small-to-medium sized datasets. 
 
 **Shuffle joins** involve redistributing both DataFrames across nodes based on the join key. That’s necessary for large datasets but requires more resources.
+
+What are **UDFs (User Defined Functions) **in Spark? How do you use them?
+User Defined Functions (UDFs) enable users to extend the capabilities of Spark SQL by **writing custom functions for tasks that require a logic not available in Spark**. 
+
+Candidates should explain how to define UDFs in Scala, Python, or Java and use them for Spark SQL queries. Skilled applicants should also know that **UDFs might have performance issues**, because they run slower than built-in functions. This means that using higher-order functions whenever possible is the best approach
+
+<img width="394" alt="image" src="https://github.com/user-attachments/assets/b483390d-5aed-4283-81ef-4989df66ac9c">
+
 
 **Dynamic DataFrame**
 
