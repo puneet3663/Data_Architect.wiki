@@ -1,3 +1,13 @@
+https://www.youtube.com/watch?v=l5UcUEt1IzM&t=1s
+
+This is how Data Valut looks like:-
+
+<img width="950" alt="image" src="https://github.com/user-attachments/assets/95f60da2-29cd-4189-86ce-f18aa3d895e6">
+
+<img width="560" alt="image" src="https://github.com/user-attachments/assets/16c25060-7b64-433e-b434-a8d9826b8868">
+
+
+
 <img width="598" alt="image" src="https://github.com/user-attachments/assets/52b21036-3c47-463d-90e5-eaee1dffaf89">
 
 Data Vault filled the gap between Dimensional modelling and 3NF
