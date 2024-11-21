@@ -1,6 +1,6 @@
 https://www.youtube.com/watch?v=l5UcUEt1IzM&t=1s
 
-This is how Data Valut looks like:-
+This is how Data Vault looks like:-
 
 <img width="950" alt="image" src="https://github.com/user-attachments/assets/95f60da2-29cd-4189-86ce-f18aa3d895e6">
 
