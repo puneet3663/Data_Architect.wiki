@@ -1,4 +1,8 @@
+Need to explore this channel where DataBricks videos are there
+
+**youtube.com/@easewithdata/videos**
  
+
 ![image](https://github.com/user-attachments/assets/c9d2c6db-4923-4b04-a0ed-d4855f763f54)
 
 Select premium for lab purpose 
