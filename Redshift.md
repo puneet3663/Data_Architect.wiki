@@ -26,3 +26,20 @@ _**Now see the even distribution disadvantages without defining distkey and sort
 
 <img width="501" alt="image" src="https://github.com/user-attachments/assets/238c3305-032f-49e3-843f-5a665d44e22b">
 
+
+
+**Case insensitive column creation and querying it:-**
+
+_create table T1 (_
+  _col1 Varchar(20) collate case_insensitive_
+ _);_
+            
+insert into T1 values ('bob'), ('john'), ('Tom'), ('JOHN'), ('Bob');
+
+<img width="248" alt="image" src="https://github.com/user-attachments/assets/150281f8-2bdf-4a0c-8484-2120d7d096b8">
+
+<img width="437" alt="image" src="https://github.com/user-attachments/assets/38107283-0fa7-46ac-baff-731dfe9d8c8d">
+
+<img width="347" alt="image" src="https://github.com/user-attachments/assets/24aca93d-3475-479b-816a-4076c8eca754">
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/f65f03e1-c415-4f65-a014-be41aa4dcff0">
