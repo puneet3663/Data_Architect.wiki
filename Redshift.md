@@ -1,3 +1,15 @@
+create table myevent(
+eventid int,
+eventname varchar(200),
+eventcity varchar(30))
+diststyle even;
+
+_**select "column", type, encoding, distkey, sortkey**_
+_**from pg_table_def where tablename = 'myevent';**_
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/b7e8451e-543f-49be-900c-a80aab56cdf7">
+
+
 USERID is defined as the SORTKEY column and the DISTKEY column
 
 
@@ -43,3 +55,5 @@ insert into T1 values ('bob'), ('john'), ('Tom'), ('JOHN'), ('Bob');
 <img width="347" alt="image" src="https://github.com/user-attachments/assets/24aca93d-3475-479b-816a-4076c8eca754">
 
 <img width="397" alt="image" src="https://github.com/user-attachments/assets/f65f03e1-c415-4f65-a014-be41aa4dcff0">
+
+
