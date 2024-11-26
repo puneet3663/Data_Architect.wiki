@@ -62,7 +62,6 @@ It automatically uses high-performance SSD-based local storage as a Tier-1 cache
 
 **Question 13 How do you manage security in Amazon Redshift?**
 
-
 _**Network Security:**_
 * VPC Endpoint: Use a VPC endpoint to establish a private connection between your VPC and the Redshift cluster, eliminating public internet exposure. 
 * Security Groups: Configure security groups to restrict inbound and outbound traffic to specific IP addresses or security groups.   
@@ -89,6 +88,8 @@ _**Auditing and Monitoring:**_
 * Monitoring Tools: Use monitoring tools to detect anomalies, security threats, and unauthorized access attempts.   
 * Alerting: Set up alerts for critical security events to enable timely response.
 
+
+***
 
 
 # Spark
@@ -209,7 +210,7 @@ _The best strategies to manage skewed data in Spark include: _
 * Using custom partitioning to distribute data more evenly.
 * Using broadcast joins to avoid shuffling large datasets
 
-
+***
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Data Architect
 
