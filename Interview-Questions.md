@@ -38,6 +38,57 @@ All times data are stored without timezone information and are **considered to b
 * Another problem that is seemed is on the dashboard. The dashboard is too slow.
 * Another problem in Amazon Redshift is the “black box”. It is very difficult to observe ‘what’s going on’.
 
+**Question 9 list of tables and list of columns**
+
+<img width="487" alt="image" src="https://github.com/user-attachments/assets/52dd0f78-a315-40ee-871c-c4635406b8e2">
+
+**Question 10 Enhanced VPC Routing in Amazon Redshift**
+
+Enhanced VPC Routing is a feature in Amazon Redshift that allows you to route network traffic between your Redshift cluster and other resources through your Virtual Private Cloud (VPC). By default, Redshift traffic is routed through the public internet. However, **with Enhanced VPC Routing, you can force this traffic to go through your VPC**, enabling you to leverage VPC security features like security groups, network access control lists (NACLs), and VPC endpoints
+
+_**Redshift Spectrum doesn’t use Enhanced VPC Routing**_
+
+**Question 11**
+
+Redshift Spectrum lets you split storage and compute, allowing you to scale each of them independently. You can set up as many Amazon Redshift clusters as you need to query your Amazon S3 data lake, providing high availability and unlimited concurrence. Redshift Spectrum gives you the right to store your data wherever you want, in the format you want, and to have it ready for processing when you need it.
+
+while Redshift Spectrum leverages the computational power of your Redshift cluster, _**it also extends beyond its limitations by utilizing additional AWS compute resources to efficiently process and analyze large datasets stored in external data sources**_. This makes it a powerful tool for data analysts and data scientists to extract insights from massive amounts of data.
+
+**Question 12 What is Amazon Redshift managed storage?**
+
+Amazon Redshift managed storage is available with RA3 node types which allows you to scale and pay for computing and storing separately so that you can configure your cluster based on your computing needs.
+
+It automatically uses high-performance SSD-based local storage as a Tier-1 cache and takes advantage of optimizations such as data block temperature, data blockage, and workload patterns to deliver high performance while scaling storage automatically to Amazon S3 as required without requiring action.
+
+**Question 13 How do you manage security in Amazon Redshift?**
+
+
+_**Network Security:**_
+* VPC Endpoint: Use a VPC endpoint to establish a private connection between your VPC and the Redshift cluster, eliminating public internet exposure. 
+* Security Groups: Configure security groups to restrict inbound and outbound traffic to specific IP addresses or security groups.   
+* IAM Roles: Grant IAM roles specific permissions to access your Redshift cluster, limiting access to authorized users
+
+_**Data Encryption:**_
+* At-rest Encryption: Encrypt your data at rest using AWS Key Management Service (KMS) keys.   
+* In-transit Encryption: Encrypt data in transit using TLS/SSL encryption
+
+_**User Access Control:**_
+* IAM Integration: Leverage IAM to manage user identities and permissions for accessing Redshift.   
+* Database User Roles: Create database user roles with specific permissions to limit access to sensitive data.   
+* Password Policy: Enforce strong password policies for database users.
+* IAM Authentication: Use IAM authentication to generate temporary database credentials, reducing the risk of credential compromise.
+
+_** Data Privacy and Masking:**_
+* Row-Level Security (RLS): Restrict access to specific rows of data based on user roles and attributes.   
+* Column-Level Security (CLS): Mask or encrypt specific columns of data to protect sensitive information.   
+* Data Masking: Apply data masking techniques to hide sensitive data from unauthorized users.
+
+_**Auditing and Monitoring:**_
+
+* Audit Logs: Enable audit logging to track user activity, database changes, and security events.   
+* Monitoring Tools: Use monitoring tools to detect anomalies, security threats, and unauthorized access attempts.   
+* Alerting: Set up alerts for critical security events to enable timely response.
+
 
 
 # Spark
