@@ -88,6 +88,23 @@ _**Auditing and Monitoring:**_
 * Monitoring Tools: Use monitoring tools to detect anomalies, security threats, and unauthorized access attempts.   
 * Alerting: Set up alerts for critical security events to enable timely response.
 
+**Question 14 What are the Limits per Region in Amazon Redshift?*
+
+* The maximum number of tables is 9,900 for large and xlarge cluster node types and 20,000 for 8xlarge cluster node types.
+* The number of user-defined databases you can create per cluster is 60.
+* The number of concurrent user connections that can be made to a cluster is 500.
+* The number of AWS accounts you can authorize to restore a snapshot is 20 for each snapshot and 100 for each AWS KMS key
+
+**Question 15 What are the limitations of Amazon Redshift?**
+
+* Redshift is a data warehousing service and is **not designed for real-time**, low-latency workloads. It may not be suitable for applications that require fast writes or reads.
+* Redshift is based on the PostgreSQL database engine and **does not support all features of PostgreSQL** or other database engines.
+* **Redshift has a maximum cluster size of 128 nodes**. If you need to scale beyond this limit, you will need to use multiple clusters or a different database service.
+* Redshift only supports a limited set of data types, including numeric, character, and date/time types. **It does not support complex data types such as arrays or objects**.
+* Redshift **does not support transactions or ACID **compliance. This means that it is not suitable for applications that require transactional consistency.
+* Redshift has a **maximum table size of 1.6 TB and a maximum column size of 65535 bytes**. If you need to store larger amounts of data or longer columns, you will need to use a different database service.
+* Redshift has a **maximum of 20,000 tables per cluster and a maximum of 10,000 columns per table**. If you need to create more tables or columns, you will need to use a different database service.
+
 
 ***
 
