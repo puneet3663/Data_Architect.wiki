@@ -27,3 +27,10 @@ This is the special sauce that turns an ordinary function into a window function
 
 * NTILE(): Distributes rows into a specified number of roughly equal groups, useful for dividing data into quartiles or deciles. For example, NTILE(4) OVER (ORDER BY salary) would assign each row to one of four salary quartiles.
 
+<u>**Example 1:-**
+
+<img width="383" alt="image" src="https://github.com/user-attachments/assets/b044a3a6-2f0e-477f-b350-14f1470cf7b1">
+
+<u>**RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS dept_ranking,**
+
+<img width="472" alt="image" src="https://github.com/user-attachments/assets/77bcdac4-b361-48eb-87b5-b70d33a9cfbf">
