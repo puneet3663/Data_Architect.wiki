@@ -635,22 +635,9 @@ Machine Learning: Implementing machine learning models involves training models 
 
 _Need to study in detail_
 
-**Question 10 pyspark Cache example**
+**Question 10 How do you deploy machine learning models?**
 
-from pyspark.sql import SparkSession
-from pyspark.sql.functions import col, sum
-spark = SparkSession.builder.appName("CachingExample").getOrCreate()
-df = spark.read.format("csv").load("path/to/your/data.csv", header=True, inferSchema=True)
-filtered_df = df.filter(col("column_name") > 1000)
-**filtered_df.cache()**
-aggregated_df = filtered_df.groupBy("category").agg(sum("amount").alias("total_amount"))
-**aggregated_df.cache()**
-small_df = spark.read.format("csv").load("path/to/small_data.csv", header=True, inferSchema=True)
-joined_df1 = aggregated_df.join(small_df, "common_column")
-joined_df2 = aggregated_df.join(small_df, "common_column")
-joined_df3 = aggregated_df.join(small_df, "common_column")
-joined_df1.show()
-joined_df2.show()
-joined_df3.show()
-**filtered_df.unpersist()**
-**aggregated_df.unpersist()**
+Deploying machine learning models in Databricks is also pretty straightforward. First, you train your model using libraries like **TensorFlow, PyTorch, or Scikit-Learn**. Then, you use **MLflow to keep track of your experiments**, manage your models, and make sure everything’s reproducible. To get your model up and running, you deploy it as a REST API using MLflow’s features. Lastly, you can set up Databricks Jobs to handle model retraining and evaluation on a schedule.
+
+
+
