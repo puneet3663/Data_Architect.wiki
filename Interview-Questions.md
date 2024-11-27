@@ -574,4 +574,32 @@ Data sharing via Snowflake allows organizations to share data quickly and secure
 * Data sharing between functional units 
 * Sharing data between geographically dispersed areas.
 
+***
+
+# Data Bricks
+
+**Question 1 What is Databricks, and what are its key features?**
+
+Databricks is a data analytics platform known for its collaborative notebooks, its Spark engine, and its data lakes, such as **Delta Lake which has ACID** transactions. Databricks also, of course, integrates with various data sources and BI tools and offers good security features.
+
+The core architecture of Databricks is made up of a few key parts. 
+* First, there's the Databricks Runtime, which includes essential components like **Spark** that run on a cluster. 
+* Then, there are the clusters themselves, which are scalable compute resources used for running notebooks and jobs. 
+* Notebooks in Databricks are interactive documents that mix code, visualizations, and text. 
+* The workspace is where you organize and manage these notebooks, as well as libraries and experiments. 
+* Lastly, there's the Databricks File System, which is a distributed file system that's attached to the clusters.
+
+**Question 2 How do you set up and manage clusters?**
+To set up a cluster, start by heading over to the Databricks workspace and clicking on "Clusters." Then, hit the "Create Cluster" button. You'll need to configure your cluster by choosing the cluster mode, instance types, and the Databricks Runtime version, among other settings. Once you're done with that, simply click "Create Cluster". Then, to manage clusters, you can monitor resource usage, configure autoscaling, install necessary libraries, and manage permissions through the Clusters UI or using the Databricks REST API.
+
+**Question 3 Explain how Spark is used in Databricks**
+Databricks uses Apache Spark as its main engine. In Databricks, Spark handles large-scale data processing with RDDs and DataFrames, runs machine learning models through MLlib, manages stream processing with Spark Structured Streaming, and executes SQL-based queries with Spark SQL. 
+
+**Question 4 What are data pipelines, and how do you create them?**
+
+Data pipelines are basically a series of steps to process data. To set up a data pipeline in Databricks, you start by writing **[ETL] scripts** in Databricks **notebooks**. Then, you can manage and **automate **these workflows using Databricks Jobs. For reliable and scalable storage, **Delta Lake** is a good choice. Databricks also lets you connect with various data sources and destinations using built-in connectors.
+
+**Question 5 How do you monitor and manage resources in Databricks?**
+
+To keep an eye on and manage resources in Databricks, you have a few handy options. First, you can use the **Databricks UI,** which lets you track cluster performance, job execution, and how resources are being used. Then there's the **Spark UI**, which provides job execution details, including stages and tasks. If you prefer automation, the Databricks **REST API** offers a way to programmatically manage clusters and jobs.
 
