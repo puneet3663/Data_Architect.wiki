@@ -117,6 +117,8 @@ _**Auditing and Monitoring:**_
 
 PySpark, while powerful, can sometimes be performance-intensive, especially when dealing with large datasets. Here are 10 essential tips to optimize your PySpark applications:
 
+
+
 **_Optimize Data Serialization:_**
 * Use **Parquet or ORC formats** for efficient data storage and retrieval.
 * Consider using **Snappy or LZ4 compression** for better storage efficiency.
@@ -575,6 +577,18 @@ Data sharing via Snowflake allows organizations to share data quickly and secure
 * Sharing data between geographically dispersed areas.
 
 ***
+#AWS Questions
+
+https://www.datacamp.com/blog/top-aws-interview-questions-and-answers
+
+***
+
+#Cloudformation
+
+Need to add
+
+***
+
 
 # Data Bricks
 
@@ -584,10 +598,10 @@ Databricks is a data analytics platform known for its collaborative notebooks, i
 
 The core architecture of Databricks is made up of a few key parts. 
 * First, there's the Databricks Runtime, which includes essential components like **Spark** that run on a cluster. 
-* Then, there are the clusters themselves, which are scalable compute resources used for running notebooks and jobs. 
-* Notebooks in Databricks are interactive documents that mix code, visualizations, and text. 
-* The workspace is where you organize and manage these notebooks, as well as libraries and experiments. 
-* Lastly, there's the Databricks File System, which is a distributed file system that's attached to the clusters.
+* Then, there are the **clusters** themselves, which are scalable compute resources used for running notebooks and jobs. 
+* **Notebooks** in Databricks are interactive documents that mix code, visualizations, and text. 
+* The **workspace** is where you organize and manage these notebooks, as well as libraries and experiments. 
+* Lastly, there's the **Databricks File System**, which is a distributed file system that's attached to the clusters.
 
 **Question 2 How do you set up and manage clusters?**
 To set up a cluster, start by heading over to the Databricks workspace and clicking on "Clusters." Then, hit the "Create Cluster" button. You'll need to configure your cluster by choosing the cluster mode, instance types, and the Databricks Runtime version, among other settings. Once you're done with that, simply click "Create Cluster". Then, to manage clusters, you can monitor resource usage, configure autoscaling, install necessary libraries, and manage permissions through the Clusters UI or using the Databricks REST API.
@@ -603,3 +617,64 @@ Data pipelines are basically a series of steps to process data. To set up a data
 
 To keep an eye on and manage resources in Databricks, you have a few handy options. First, you can use the **Databricks UI,** which lets you track cluster performance, job execution, and how resources are being used. Then there's the **Spark UI**, which provides job execution details, including stages and tasks. If you prefer automation, the Databricks **REST API** offers a way to programmatically manage clusters and jobs.
 
+**Question 6 Describe the data storage options available in Databricks**
+Databricks offers several ways to store data. First, there's the Databricks File System for storing and managing files. Then, there's Delta Lake, an open-source storage layer that adds ACID transactions to Apache Spark, making it more reliable. Databricks also integrates with cloud storage services like **[AWS S3] Azure Blob Storage, and Google Cloud Storage**. Plus, you can connect to a range of **external databases, both relational and NoSQL**, using JDBC
+
+**Question 7 How to increase Spark Performance?**
+* tuning Spark configurations, 
+* caching data, 
+* partitioning data appropriately, and 
+* optimizing joins and shuffles. 
+
+**Question 8 CI/CD pipelines**
+CI/CD Pipelines: Building CI/CD pipelines involves integrating Databricks with version control, automated testing, and deployment tools. You should know how to use Databricks CLI or REST API for automation and ensure continuous integration and delivery of your Databricks applications.
+_Need to study in detail_
+
+**Question 9 Machine learning**
+Machine Learning: Implementing machine learning models involves training models using [TensorFlow](https://www.datacamp.com/tutorial/tensorflow-tutorial) or [PyTorch](https://www.datacamp.com/tutorial/pytorch-tutorial-building-a-simple-neural-network-from-scratch). You should be proficient in using MLflow for experiment tracking, model management, and deployment, ensuring your models are reproducible and scalable.
+
+_Need to study in detail_
+
+**Question 10 pyspark Cache example**
+
+from pyspark.sql import SparkSession
+from pyspark.sql.functions import col, sum
+
+# Create a SparkSession
+spark = SparkSession.builder.appName("CachingExample").getOrCreate()
+
+# Read the large dataset
+df = spark.read.format("csv").load("path/to/your/data.csv", header=True, inferSchema=True)
+
+# Filter the data (expensive operation)
+filtered_df = df.filter(col("column_name") > 1000)
+
+# Cache the filtered DataFrame
+**filtered_df.cache()**
+
+# Aggregate the filtered data (expensive operation)
+aggregated_df = filtered_df.groupBy("category").agg(sum("amount").alias("total_amount"))
+
+# Cache the aggregated DataFrame
+**aggregated_df.cache()**
+
+# Join the aggregated DataFrame with another DataFrame multiple times
+small_df = spark.read.format("csv").load("path/to/small_data.csv", header=True, inferSchema=True)
+
+# First join
+joined_df1 = aggregated_df.join(small_df, "common_column")
+
+# Second join
+joined_df2 = aggregated_df.join(small_df, "common_column")
+
+# Third join
+joined_df3 = aggregated_df.join(small_df, "common_column")
+
+# Trigger the actions to force caching
+joined_df1.show()
+joined_df2.show()
+joined_df3.show()
+
+# Unpersist the cached DataFrames when no longer needed
+**filtered_df.unpersist()**
+**aggregated_df.unpersist()**
