@@ -1,0 +1,29 @@
+<ins>_**Window Functions**_</ins>
+
+unlike aggregate functions, which collapse data into a single result, window functions **<ins>preserve the rows</ins>** of your table.
+
+<u>PARTITION BY</u>: 
+
+Think of this as creating mini-groups within your data. If you’re calculating a running total by department, PARTITION BY department would ensure that each department’s total is calculated separately.
+
+<u>OVER(): 
+
+This is the special sauce that turns an ordinary function into a window function. It defines the window or set of rows over which the function operates.
+
+<u>**Common Use Cases:**</u>
+
+* <u>Running Totals:</u> Summing values across rows in a sequence, like cumulative sales.
+* <u>Ranking:</u> Assigning a rank or position to rows based on some criteria, such as sales figures.
+* <u>Moving Averages:</u> Calculating averages over a specific range of rows, useful in time series analysis.
+
+![image](https://github.com/user-attachments/assets/cbfb5ba6-e072-49b2-9187-8e3933565adf)
+
+<u>Ranking Functions
+
+
+* ROW_NUMBER(): Assigns a unique sequential integer to rows within a partition. It’s useful for tasks like numbering orders placed by a customer.
+
+* RANK() and DENSE_RANK(): These functions rank rows based on a specified order. The difference between them? RANK() will leave gaps in the ranking sequence if there are ties, whereas DENSE_RANK() does not. For example, you might rank employees within departments by salary using RANK() OVER (PARTITION BY department ORDER BY salary DESC).
+
+* NTILE(): Distributes rows into a specified number of roughly equal groups, useful for dividing data into quartiles or deciles. For example, NTILE(4) OVER (ORDER BY salary) would assign each row to one of four salary quartiles.
+
