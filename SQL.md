@@ -58,4 +58,34 @@ VALUES
     (10, 'Jack', 'MARKETING', 58000);
 
 
+select emp_id, emp_name, department, salary, 
+  rank() over (partition by department order by salary desc) as rank_
+  from emp
+
+<img width="730" alt="image" src="https://github.com/user-ttachments/assets/a9841fea-a342-4ae1-bf3a-eae3d3d47ae4">
+
+<img width="748" alt="image" src="https://github.com/user-attachments/assets/d494293d-e441-4df5-a0a2-40bba38ed386">
+
+One thing to be noted here is that since partition by is done on department, when result comes, department is automatically sorted.
+
+**SELECT**
+    **emp_id,**
+    **emp_name,**
+    **department,**
+    **salary**
+**FROM (**
+    **SELECT**
+        **emp_id,**
+        **emp_name,**
+        **department,**
+        **salary,**
+        **RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS rank_**
+    **FROM**
+        **emp**
+**) AS ranked_emp**
+**WHERE**
+    **rank_ = 1;**
+
+<img width="656" alt="image" src="https://github.com/user-attachments/assets/9428e77e-a972-4d89-aba3-1592cfdd46ff">
+
 
