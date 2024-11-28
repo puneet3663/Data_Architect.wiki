@@ -34,3 +34,28 @@ This is the special sauce that turns an ordinary function into a window function
 <u>**RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS dept_ranking,**
 
 <img width="472" alt="image" src="https://github.com/user-attachments/assets/77bcdac4-b361-48eb-87b5-b70d33a9cfbf">
+
+<u>**Example 2**
+
+CREATE TABLE emp (
+    emp_id INT PRIMARY KEY,
+    emp_name VARCHAR(50),
+    department VARCHAR(50),
+    salary DECIMAL(10,2)
+);
+
+INSERT INTO emp (emp_id, emp_name, department, salary)
+VALUES
+    (1, 'Alice', 'IT', 50000),
+    (2, 'Bob', 'IT', 60000),
+    (3, 'Charlie', 'IT', 55000),
+    (4, 'David', 'SCIENCE', 45000),
+    (5, 'Emily', 'SCIENCE', 52000),
+    (6, 'Frank', 'SCIENCE', 48000),
+    (7, 'Grace', 'SCIENCE', 55000),
+    (8, 'Henry', 'HR', 40000),
+    (9, 'Isabella', 'FINANCE', 65000),
+    (10, 'Jack', 'MARKETING', 58000);
+
+
+
