@@ -114,8 +114,29 @@ _**Auditing and Monitoring:**_
 **Spark Performance**
 
 
-How is distinct() different from dropDuplicates()?
+**How is distinct() different from dropDuplicates()?**
 distinct() and dropDuplicates() in PySpark are used to remove duplicate rows, but there is a subtle difference. distinct() considers all columns when identifying duplicates, while dropDuplicates() allowing you to specify a subset of columns to determine uniqueness.
+
+**Can distinct() be used on specific columns only?**
+PySpark does not support specifying multiple columns with distinct() in order to remove the duplicates. We can use the dropDuplicates() transformation on specific columns to achieve the uniqueness of the columns.
+
+**Does distinct() maintain the original order of rows?**
+distinct() does not maintain the original order of the rows. To guarantee the original order we should perform additional sorting operations after distinct().
+
+repartition() increases or decreases the partitions, whereas coalesce() only decreases the number of partitions efficiently.
+
+PySpark repartition() and coalesce() are very expensive operations as they shuffle the data across many partitions; hence, try to minimize using these as much as possible.
+
+And, even decreasing the partitions also results in moving data from all partitions. hence when you wanted to decrease the partition recommendation is to use coalesce()
+
+<img width="917" alt="image" src="https://github.com/user-attachments/assets/49e014d6-958f-467d-8536-0b53f41df862">
+
+
+Spark DataFrame coalesce() is used only to decrease the number of partitions. This is an optimized or improved version of repartition() where the movement of the data across the partitions is fewer using coalesce.
+
+<img width="930" alt="image" src="https://github.com/user-attachments/assets/32ef8353-222b-49e9-b8be-f2f70c5b31df">
+
+<img width="891" alt="image" src="https://github.com/user-attachments/assets/2182fbc3-89a6-4bbb-9701-4967986fe3da">
 
 
 **Top 10 Steps to Increase PySpark Performance**
