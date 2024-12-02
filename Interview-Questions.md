@@ -113,6 +113,11 @@ _**Auditing and Monitoring:**_
 
 **Spark Performance**
 
+
+How is distinct() different from dropDuplicates()?
+distinct() and dropDuplicates() in PySpark are used to remove duplicate rows, but there is a subtle difference. distinct() considers all columns when identifying duplicates, while dropDuplicates() allowing you to specify a subset of columns to determine uniqueness.
+
+
 **Top 10 Steps to Increase PySpark Performance**
 
 PySpark, while powerful, can sometimes be performance-intensive, especially when dealing with large datasets. Here are 10 essential tips to optimize your PySpark applications:
