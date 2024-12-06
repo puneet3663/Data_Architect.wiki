@@ -1,3 +1,9 @@
+AnalysisException: [DATATYPE_MISMATCH.UNEXPECTED_INPUT_TYPE] Cannot resolve "explode(name)" due to data type mismatch: Parameter 1 requires the ("ARRAY" or "MAP") type, however "name" has the type "STRING".
+
+**Above error means that explode function works only on array or map data types and not on string data types.**
+
+***
+
 Here are some common functions used in PySpark DataFrames, along with their descriptions:
 
 Basic Functions:
