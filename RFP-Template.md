@@ -57,7 +57,7 @@ Existing Data flow
 
 # Payment terms and conditions
 
-#RFP response guidelines
+# RFP response guidelines
 
 # General guidelines
 
