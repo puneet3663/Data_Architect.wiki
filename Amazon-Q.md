@@ -23,6 +23,17 @@
 
 <img width="963" alt="image" src="https://github.com/user-attachments/assets/60cdeaa0-916b-4491-acfe-8e7d9064b721" />
 
+<img width="957" alt="image" src="https://github.com/user-attachments/assets/30a56e5c-18ec-4371-97a0-08618f0f7bc5" />
+
+# _**data set**_
+
+<img width="890" alt="image" src="https://github.com/user-attachments/assets/6833faa1-9b17-44e5-bc4d-d9485138591d" />
+
+_**see the result below**_
+
+<img width="956" alt="image" src="https://github.com/user-attachments/assets/346cfc3e-10e2-4b7c-9073-afbad20e27f3" />
+
+
 upto here
 
 
