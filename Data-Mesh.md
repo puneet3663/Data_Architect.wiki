@@ -1,5 +1,8 @@
 https://www.youtube.com/watch?v=M0iVfM3bAhw
 
+![image](https://github.com/user-attachments/assets/e6612fda-d1ba-4fde-8fc9-d533cdb8c6d2)
+
+
 <img width="499" alt="image" src="https://github.com/user-attachments/assets/eef43040-81c3-469a-9848-7826b80f249f">
 
 in Data Lake, it is ELT not ETL.
