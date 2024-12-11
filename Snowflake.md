@@ -1,3 +1,14 @@
+<u>**Snowflake vs Redshift**
+
+* separate storage and compute. More flexible and cost effective.
+* snowflake is more than traditional data warehouse.
+* superior performance especially for complex queries.
+* better support on real time streaming data.
+* quick scalability.
+* redshift is better when whole ecosystem is tightly coupled with AWS native services.
+* you don't need to explicitly define partitions in Snowflake
+
+
 Certainly! I'll provide you with an example of how to set up and use Snowpipe to automatically load data from Amazon S3 into Snowflake. This process involves several steps, including SQL commands in Snowflake and some AWS configuration. Here's a step-by-step guide:
 1.	First, let's create a table in Snowflake to receive the data:
 
