@@ -17,3 +17,7 @@ Consume the data using Kafka consumer using below:-
 
 <img width="941" alt="image" src="https://github.com/user-attachments/assets/8c9915c2-1079-4675-a4ac-a961ba99d3b5" />
 
+
+Tried to consume the data again and it is again available:-
+
+<img width="946" alt="image" src="https://github.com/user-attachments/assets/81663ecb-aacc-4df8-a45b-5d43286162b8" />
