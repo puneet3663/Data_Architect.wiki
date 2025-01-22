@@ -4,6 +4,8 @@ SET 'auto.offset.reset' = 'earliest';
 --this option will make sure that all streams will process the existing test data
 
 View the data in the member_signups topic:
+
+
 PRINT 'member_signups' FROM BEGINNING;
 
 ---
@@ -17,6 +19,8 @@ CREATE STREAM member_signups
     VALUE_FORMAT='DELIMITED');
 
 View the data in the member_contact topic:
+
+
 PRINT 'member_contact' FROM BEGINNING;
 
 ---
