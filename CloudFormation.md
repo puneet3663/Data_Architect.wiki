@@ -1,8 +1,30 @@
 Steps:
 1) click on CodeCommit
 2) create repository
-3) you can add any [Code File](https://github.com/linuxacademy/content-IAC-on-AWS-with-Cloudformation/blob/main/Lab1/lab1_s3.yml) to this repository, add email address and commit. This will come under Code page
-4) 
+3) you can add any [Code File](https://github.com/linuxacademy/content-IAC-on-AWS-with-Cloudformation/blob/main/Lab1/lab1_s3.yml) to this repository, add email address and commit. This will come under Code page. This example is of 
+
+_**This CloudFormation template creates an Amazon S3 bucket with several custom configurations.**_
+
+Once this step is done, it looks like this
+
+<img width="764" alt="image" src="https://github.com/user-attachments/assets/339e4b87-d5a2-4c6f-84a2-58cd6c43f270" />
+
+4) serviceroles needs to be there: one for codepipeline, other for cloudformation.
+create cloudformation servicerole and attach s3 policy with it
+
+5) Now go to CodePipeline and "create Pipeline" and there _**it will create a new servicerole there itself.**_
+ 
+<img width="757" alt="image" src="https://github.com/user-attachments/assets/dfe89a04-ae39-42c0-a71e-4ddafa3b5b5e" />
+
+Below option will select code provider - CodeCommit which is awesome
+
+<img width="803" alt="image" src="https://github.com/user-attachments/assets/4543d2d5-16cd-40c3-9513-3208fcb9deb0" />
+
+<img width="536" alt="image" src="https://github.com/user-attachments/assets/6588adcb-edb5-4a0b-b355-de8ab655b669" />
+
+note that CloudWatch automatically trigger the pipeline whenever there is any change in the CodeCommit repository as shown in the above screenshot.
+
+
 
 _**Demo:**_
 
