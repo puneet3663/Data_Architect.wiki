@@ -1,3 +1,16 @@
+Steps:
+1) click on CodeCommit
+2) create repository
+3) you can add any [Code File](https://github.com/linuxacademy/content-IAC-on-AWS-with-Cloudformation/blob/main/Lab1/lab1_s3.yml) to this repository, add email address and commit. This will come under Code page
+4) 
+
+_**Demo:**_
+
+<img width="893" alt="image" src="https://github.com/user-attachments/assets/a8597266-ca8f-40dc-94f1-fbc124a424c3" />
+
+
+
+
 <img width="535" alt="image" src="https://github.com/user-attachments/assets/6b2a2693-b843-431e-bc4d-47b88cd2317e" />
 <img width="533" alt="image" src="https://github.com/user-attachments/assets/53638b1f-3d96-4b1d-8fc1-0462b49e9e0b" />
 <img width="532" alt="image" src="https://github.com/user-attachments/assets/24576953-21c2-4b1c-806b-1c7c425e3758" />
