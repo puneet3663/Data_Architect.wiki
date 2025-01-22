@@ -17,11 +17,15 @@ Parameters:
 
     Default: t2.micro
     Description: Type of EC2 instance
+
   RDSDBName:
+
     Type: String
     Default: mydatabase
     Description: Name of the RDS database
+
   DynamoDBTableName:
+
     Type: String
     Default: MyDynamoDBTable
     Description: Name of the DynamoDB table
