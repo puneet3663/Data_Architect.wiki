@@ -10,8 +10,11 @@ AWSTemplateFormatVersion: '2010-09-09'
 Description: CloudFormation template for a project using DynamoDB, EC2, Step Functions, RDS, S3, and AWS Glue.
 
 Parameters:
+
   EC2InstanceType:
+
     Type: String
+
     Default: t2.micro
     Description: Type of EC2 instance
   RDSDBName:
