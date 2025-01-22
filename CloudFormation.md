@@ -1,3 +1,140 @@
 <img width="535" alt="image" src="https://github.com/user-attachments/assets/6b2a2693-b843-431e-bc4d-47b88cd2317e" />
 <img width="533" alt="image" src="https://github.com/user-attachments/assets/53638b1f-3d96-4b1d-8fc1-0462b49e9e0b" />
 <img width="532" alt="image" src="https://github.com/user-attachments/assets/24576953-21c2-4b1c-806b-1c7c425e3758" />
+
+
+<u>_**Example Below**_
+
+
+AWSTemplateFormatVersion: '2010-09-09'
+Description: CloudFormation template for a project using DynamoDB, EC2, Step Functions, RDS, S3, and AWS Glue.
+
+Parameters:
+  EC2InstanceType:
+    Type: String
+    Default: t2.micro
+    Description: Type of EC2 instance
+  RDSDBName:
+    Type: String
+    Default: mydatabase
+    Description: Name of the RDS database
+  DynamoDBTableName:
+    Type: String
+    Default: MyDynamoDBTable
+    Description: Name of the DynamoDB table
+
+Resources:
+  S3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub "${AWS::StackName}-data-bucket"
+
+  DynamoDBTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Ref DynamoDBTableName
+      AttributeDefinitions:
+        - AttributeName: Id
+          AttributeType: S
+      KeySchema:
+        - AttributeName: Id
+          KeyType: HASH
+      BillingMode: PAY_PER_REQUEST
+
+  RDSInstance:
+    Type: AWS::RDS::DBInstance
+    Properties:
+      DBInstanceIdentifier: !Sub "${AWS::StackName}-rds-instance"
+      DBName: !Ref RDSDBName
+      AllocatedStorage: 20
+      DBInstanceClass: db.t2.micro
+      Engine: mysql
+      MasterUsername: admin
+      MasterUserPassword: password123 # Use Secrets Manager in real scenarios
+
+  GlueJob:
+    Type: AWS::Glue::Job
+    Properties:
+      Name: !Sub "${AWS::StackName}-glue-job"
+      Role: !GetAtt GlueServiceRole.Arn
+      Command:
+        Name: glueetl
+        ScriptLocation: !Sub "s3://${S3Bucket}/scripts/glue-script.py"
+        PythonVersion: 3
+
+  GlueServiceRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: glue.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSGlueServiceRole
+
+  StepFunctionStateMachine:
+    Type: AWS::StepFunctions::StateMachine
+    Properties:
+      DefinitionString:
+        Fn::Sub: |
+          {
+            "Comment": "Example Step Function",
+            "StartAt": "Task1",
+            "States": {
+              "Task1": {
+                "Type": "Task",
+                "Resource": "arn:aws:lambda:REGION:ACCOUNT_ID:function:ExampleFunction",
+                "End": true
+              }
+            }
+          }
+      RoleArn: !GetAtt StepFunctionRole.Arn
+
+  StepFunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: states.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: StepFunctionPolicy
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: "lambda:InvokeFunction"
+                Resource: "*"
+
+  EC2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: !Ref EC2InstanceType
+      KeyName: MyKeyPair # Replace with your key pair
+      ImageId: ami-0abcdef1234567890 # Replace with a valid AMI ID
+      Tags:
+        - Key: "Name"
+          Value: "MyProjectEC2Instance"
+
+Outputs:
+  S3BucketName:
+    Description: Name of the S3 bucket
+    Value: !Ref S3Bucket
+
+  DynamoDBTable:
+    Description: Name of the DynamoDB table
+    Value: !Ref DynamoDBTableName
+
+  RDSInstanceEndpoint:
+    Description: Endpoint of the RDS instance
+    Value: !GetAtt RDSInstance.Endpoint.Address
+
+  GlueJobName:
+    Description: Name of the Glue Job
+    Value: !Ref GlueJob
