@@ -93,3 +93,9 @@ Here are some additional notes:
 
 
 This setup creates a Snowpipe that will automatically load data into your Snowflake table whenever new files are added to the specified S3 bucket. The process is near real-time, typically with only a few minutes of latency.
+
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/962dc19c-c7ef-4a71-aebd-fb380590b297" />
+
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/867147b3-25f9-47fc-9e0d-f5c7b13bc382" />
+
+
