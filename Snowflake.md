@@ -98,4 +98,7 @@ This setup creates a Snowpipe that will automatically load data into your Snowfl
 
 <img width="680" alt="image" src="https://github.com/user-attachments/assets/867147b3-25f9-47fc-9e0d-f5c7b13bc382" />
 
+<img width="463" alt="image" src="https://github.com/user-attachments/assets/1265348a-208a-4fb4-a3c1-ec3ab90f3049" />
+
+<img width="472" alt="image" src="https://github.com/user-attachments/assets/ba77e1dd-c31d-4f1a-bf82-8fa5d199610f" />
 
