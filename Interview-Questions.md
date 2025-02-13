@@ -1,3 +1,9 @@
+Parquet file: can store structure and semi structure both
+---
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/46721470-4c89-4146-8b36-1fb8ad6b8ae1" />
+
+
+
 # Redshift
 
 **Question 1 How to Use AWS Data Pipeline to Load CSV into Redshift:**
