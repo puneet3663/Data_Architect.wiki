@@ -102,3 +102,28 @@ This setup creates a Snowpipe that will automatically load data into your Snowfl
 
 <img width="472" alt="image" src="https://github.com/user-attachments/assets/ba77e1dd-c31d-4f1a-bf82-8fa5d199610f" />
 
+Snowflake Internal Tables:-
+---
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/e78f3988-8e86-4137-bde3-2afec5944d9f" />
+
+<img width="815" alt="image" src="https://github.com/user-attachments/assets/47597d74-bf73-48d5-9264-4665bc406bbe" />
+
+<img width="602" alt="image" src="https://github.com/user-attachments/assets/aee50060-56d0-442c-9524-f1db94e080b6" />
+
+above link will load entirer json data in multiple lines rather than just 1 line
+
+output below
+---
+<img width="680" alt="image" src="https://github.com/user-attachments/assets/4f5cfd62-aecb-4bbc-a148-6e1ec79dcc25" />
+
+
+<img width="516" alt="image" src="https://github.com/user-attachments/assets/96afe6df-d70e-447d-a089-1ab4f175941d" />
+
+result below:-
+--
+<img width="648" alt="image" src="https://github.com/user-attachments/assets/2f978f38-23ea-4ff5-8aa5-5ae8a7bca4aa" />
+
+InferSchema, very important
+---
+
+<img width="607" alt="image" src="https://github.com/user-attachments/assets/c01702c9-349b-41db-be9e-774d5f636137" />
