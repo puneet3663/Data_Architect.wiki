@@ -8,3 +8,6 @@ MY_TABLE
 ORDER BY CUSTOMER_CODE, EARNING_DATE`;
 
 
+<img width="627" alt="image" src="https://github.com/user-attachments/assets/032a259b-f93a-4f3e-8e0e-e07f5d75b4dd" />
+
+
