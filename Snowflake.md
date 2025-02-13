@@ -127,3 +127,24 @@ InferSchema, very important
 ---
 
 <img width="607" alt="image" src="https://github.com/user-attachments/assets/c01702c9-349b-41db-be9e-774d5f636137" />
+
+<img width="238" alt="image" src="https://github.com/user-attachments/assets/5f26d6c0-7dd3-45ec-8c90-fe630c321b46" />
+
+Querying a parquet file directly:-
+---
+<img width="323" alt="image" src="https://github.com/user-attachments/assets/253a138b-5419-4b8c-9d66-cab81a0fff30" />
+
+Lets load the above data into a table
+---
+note that one function is used to check JSON field if all good or not. if any issue is there in JSON data, it will throw an error:-
+
+<img width="794" alt="image" src="https://github.com/user-attachments/assets/f10ca702-acbb-4029-aa83-69b3cf4822e6" />
+
+<img width="430" alt="image" src="https://github.com/user-attachments/assets/0450b011-e0c4-4624-b264-67b673d3d255" />
+
+
+<img width="745" alt="image" src="https://github.com/user-attachments/assets/c51d33cc-9c9e-4cd0-aae4-746300718121" />
+
+
+both dot notation and bracket notations work same . and []
+
