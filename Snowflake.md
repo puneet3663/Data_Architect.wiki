@@ -148,3 +148,7 @@ note that one function is used to check JSON field if all good or not. if any is
 
 both dot notation and bracket notations work same . and []
 
+<img width="704" alt="image" src="https://github.com/user-attachments/assets/ff5b0265-dd18-49e5-98ad-8035b2f107af" />
+
+
+
