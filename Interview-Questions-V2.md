@@ -96,4 +96,7 @@ _**Below example code cannot be implemented in SQL. This is possible only and on
 <img width="230" alt="image" src="https://github.com/user-attachments/assets/8cbf1d12-2807-47d1-b539-4de56372f3a4">
 
 
+Windows Function in Snowflake
+---
+
 
