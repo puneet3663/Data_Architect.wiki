@@ -1,3 +1,13 @@
+https://www.codechef.com/practice/course/interview-dbms/CORECS05/problems/PPREPCS38
+https://medium.com/@sounder.rahul/top-50-data-modelling-interview-questions-for-data-engineers-16452fb874b7
+
+above link is must for preparing interview questions
+
+<img width="863" alt="image" src="https://github.com/user-attachments/assets/004ec7db-fd07-47ce-ab92-080baeda59f8" />
+
+
+
+
 Data Model does not have data.
 
 It is representation of actual data is known as Data Model.
@@ -22,4 +32,32 @@ It is vice versa as well:-
 
 
 <img width="943" alt="image" src="https://github.com/user-attachments/assets/2cd6eb52-3d02-4154-9f2c-664edc3d87c8">
+
+Logical model, first create entities
+---
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/c3ac15e9-8bf2-432e-9173-3969e4dccb51" />
+
+double click on any entity and add the attributes:-
+
+<img width="562" alt="image" src="https://github.com/user-attachments/assets/0171bead-0515-4319-bf5a-3bc00dffb152" />
+
+<img width="787" alt="image" src="https://github.com/user-attachments/assets/785b64d8-1700-4283-8649-c4f91be4b0d9" />
+
+Relational model
+---
+<img width="793" alt="image" src="https://github.com/user-attachments/assets/04c4790f-ca6a-42b2-9010-c4492cc31f47" />
+
+<img width="806" alt="image" src="https://github.com/user-attachments/assets/6c843125-9ecd-4756-af4c-1a7990400421" />
+
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/14e6d130-6d03-4287-97f9-47223b795ad5" />
+
+<img width="784" alt="image" src="https://github.com/user-attachments/assets/e83d601d-60e5-4707-97ae-00bca6fdb30c" />
+
+You can compare Prod and Dev models and difference will come like this:-
+
+<img width="940" alt="image" src="https://github.com/user-attachments/assets/ba82e46c-522e-4f89-ab48-92aab8dedc49" />
+
+
+<img width="612" alt="image" src="https://github.com/user-attachments/assets/0eb3e9ea-e037-4fa4-ab75-232dff2a6cd2" />
+
 
