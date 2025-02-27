@@ -17,6 +17,10 @@ Use the AWS Management Console or the AWS CLI to create a new pipeline.
 
 **Question 2 materialized views in Redshift**
 
+CREATE MATERIALIZED VIEW my_mv AUTO REFRESH YES AS 
+
+SELECT id, name FROM users;
+
 <img width="443" alt="image" src="https://github.com/user-attachments/assets/5250a149-7163-4773-9eaf-13693451ceb7">
 
 **Question 3 How can you verify your disk space usage in a Redshift cluster?**
