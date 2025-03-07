@@ -7,6 +7,8 @@ SELECT CUSTOMER_CODE, EARNING_DATE, AMOUNT, SUM(AMOUNT) OVER(PARTITION BY CUSTOM
 MY_TABLE
 ORDER BY CUSTOMER_CODE, EARNING_DATE`;
 
+<img width="499" alt="image" src="https://github.com/user-attachments/assets/9abdc3a2-417d-4b62-96ea-144011e56aa3" />
+
 
 <img width="627" alt="image" src="https://github.com/user-attachments/assets/032a259b-f93a-4f3e-8e0e-e07f5d75b4dd" />
 
