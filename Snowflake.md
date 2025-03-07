@@ -1,6 +1,32 @@
+https://app.pluralsight.com/ilx/video-courses/b942483a-dce7-4efc-b05c-3c10d55a24a7/f5322bec-4a2b-40d7-bf35-08be103da3e6/bf630b8a-1452-4a7b-bd77-441ed05358a5
+
+from above site, need to see demo again and take all screenshots
+---
+
 Clone it and get complete project on your laptop on any IDE
+
+
 ---
 git clone https://github.com/Ian-Fogelman/PS-SnowPro-Advanced-Data-Engineer-Data-Movement.git
+
+<img width="481" alt="image" src="https://github.com/user-attachments/assets/c849ac30-f772-4d80-8e70-ba3ea1a69f48" />
+
+<img width="863" alt="image" src="https://github.com/user-attachments/assets/72e2f419-42ab-410e-a12f-b40a9c3b574d" />
+
+<img width="899" alt="image" src="https://github.com/user-attachments/assets/bb4171b6-6191-4a61-b985-2d854a6eca46" />
+
+<img width="808" alt="image" src="https://github.com/user-attachments/assets/1205775f-ace3-40e1-b948-b3aa7a5e442e" />
+
+<img width="646" alt="image" src="https://github.com/user-attachments/assets/77b52688-c311-4c9b-8aad-4ad4890ba116" />
+
+<img width="905" alt="image" src="https://github.com/user-attachments/assets/c23bc074-d00e-40bc-82ac-7dc33f15df24" />
+
+<img width="662" alt="image" src="https://github.com/user-attachments/assets/afc4ad5d-48d8-4554-a31d-6d75259b5601" />
+
+<img width="676" alt="image" src="https://github.com/user-attachments/assets/5490dbdb-7e41-4cf2-84fe-f915f420b999" />
+
+<img width="629" alt="image" src="https://github.com/user-attachments/assets/7c6c7bbc-42bd-410a-86f2-4bb817735cf2" />
+
 
 
 
