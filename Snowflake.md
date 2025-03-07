@@ -1,3 +1,9 @@
+Clone it and get complete project on your laptop on any IDE
+---
+git clone https://github.com/Ian-Fogelman/PS-SnowPro-Advanced-Data-Engineer-Data-Movement.git
+
+
+
 <u>**Snowflake vs Redshift**
 
 * separate storage and compute. More flexible and cost effective.
