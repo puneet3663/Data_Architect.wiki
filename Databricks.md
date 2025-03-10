@@ -52,4 +52,38 @@ Cluster Type - Single Node
 Node Type - Standard_D4a_v4
 
 
+after table created in default hive metastore in azure databricks and then opening a notebook
+---
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/6756161b-71ff-4934-9cb2-2c357c57e875" />
+
+
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/99bec5cc-63d5-43ef-997d-a3ff10ead475" />
+
+
+**Delta_log folder contains the transaction logs**
+
+<img width="751" alt="image" src="https://github.com/user-attachments/assets/29083569-3335-4049-a06a-1d706bdc6fcb" />
+
+
+<img width="599" alt="image" src="https://github.com/user-attachments/assets/0bb3ba72-a4fd-4b87-b9c1-a885730c7cc9" />
+
+<img width="679" alt="image" src="https://github.com/user-attachments/assets/44854559-19a1-4a4e-9cce-2f618e0cf75a" />
+
+<img width="728" alt="image" src="https://github.com/user-attachments/assets/75fc746c-d7c5-4371-8766-f32f9f18ca7b" />
+
+<img width="684" alt="image" src="https://github.com/user-attachments/assets/e413311f-9075-4c42-be87-902697cd2cba" />
+
+SQL editor
+---
+<img width="933" alt="image" src="https://github.com/user-attachments/assets/836abdb3-c87c-4726-96fb-f25027661092" />
+
+<img width="938" alt="image" src="https://github.com/user-attachments/assets/3cfae05e-e302-40ac-8aea-68108f20f544" />
+
+
+<img width="937" alt="image" src="https://github.com/user-attachments/assets/de91a682-18aa-41a0-8c10-c85bbec5278d" />
+
+
+live dashboard is ready with no fancy external reporting tool needed
+---
+<img width="858" alt="image" src="https://github.com/user-attachments/assets/26070810-1838-4ec2-b460-928d5de8815e" />
 
