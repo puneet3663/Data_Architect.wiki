@@ -117,3 +117,10 @@ ML models on Azure Databricks
 <img width="956" alt="image" src="https://github.com/user-attachments/assets/a3531054-1d2c-4977-a321-fe0b09aadb19" />
 
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/9b043a3b-16f0-4891-af57-999ed7c0ff8c" />
+
+performance delta lake
+---
+<img width="539" alt="image" src="https://github.com/user-attachments/assets/f12af328-45fe-48f0-96c3-f82298afb12b" />
+
+<img width="548" alt="image" src="https://github.com/user-attachments/assets/873540ac-2cf9-4303-8262-9f872d1b6d1a" />
+
