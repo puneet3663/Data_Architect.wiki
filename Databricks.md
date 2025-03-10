@@ -122,5 +122,8 @@ performance delta lake
 ---
 <img width="539" alt="image" src="https://github.com/user-attachments/assets/f12af328-45fe-48f0-96c3-f82298afb12b" />
 
+ALTER TABLE your_table SET TBLPROPERTIES ('delta.autoOptimize.optimizeWrite' = 'true', 'delta.autoOptimize.autoCompact' = 'true');
+
+
 <img width="548" alt="image" src="https://github.com/user-attachments/assets/873540ac-2cf9-4303-8262-9f872d1b6d1a" />
 
