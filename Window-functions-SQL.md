@@ -1,3 +1,5 @@
+
+
 Snowflake 
 ---
 <img width="814" alt="image" src="https://github.com/user-attachments/assets/70bb635e-1230-46a1-a3a1-891f1ba198d3" />
@@ -15,5 +17,8 @@ ORDER BY CUSTOMER_CODE, EARNING_DATE`;
 QUALIFY
 ---
 <img width="581" alt="image" src="https://github.com/user-attachments/assets/523b7297-6dde-4883-962e-ab3f604a86a0" />
+
+<img width="497" alt="image" src="https://github.com/user-attachments/assets/065f5e5d-11ff-4ff7-8822-c1624046fff3" />
+
 
 
