@@ -107,3 +107,6 @@ creating delta tables on this S3 data
 <img width="901" alt="image" src="https://github.com/user-attachments/assets/bd32f67e-8755-4fec-9c9f-c503b232e65f" />
 
 
+more details are on pluralsight
+https://app.pluralsight.com/ilx/video-courses/785350b7-dcf9-4906-ae16-a3c6ff4afe75/58b6da7f-6c9c-4a04-8499-65a3c2b9a069/dec6d66e-039b-4f63-914f-970ed7b79cf5
+
