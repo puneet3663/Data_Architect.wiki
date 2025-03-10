@@ -76,6 +76,18 @@ MOVING AVERAGE()
 <img width="686" alt="image" src="https://github.com/user-attachments/assets/805f7868-41f3-4b02-9872-c2b4a183309c" />
 
 
+other windows functions
+---
+count()
+min()
+max()
+
+variance()
+VAR_SAMP(AMOUNT) OVER(PARTITION BY CUSTOMER_CODE ORDER BY EARNING_DATE)
+
+STDDEV_SAMP(AMOUNT) OVER(PARTITION BY CUSTOMER_CODE ORDER BY EARNING_DATE)
+
+
 
 
 
