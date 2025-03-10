@@ -60,7 +60,8 @@ Lead Function (LEAD)
 
 <img width="638" alt="image" src="https://github.com/user-attachments/assets/fb28a158-347b-4907-8c41-ced71aaa6143" />
 
-7. First and Last Value
+
+First and Last Value
 ---
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/f706f0f9-03f6-4338-aeec-3f33f6e9e0d9" />
 
