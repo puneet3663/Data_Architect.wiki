@@ -87,3 +87,23 @@ live dashboard is ready with no fancy external reporting tool needed
 ---
 <img width="858" alt="image" src="https://github.com/user-attachments/assets/26070810-1838-4ec2-b460-928d5de8815e" />
 
+
+Reading data from S3 to azure databricks:-
+---
+**setup environment variables and pass AWS credentials**
+
+<img width="919" alt="image" src="https://github.com/user-attachments/assets/d438b49c-80dd-44a0-95f5-c0ab9b242dce" />
+
+<img width="956" alt="image" src="https://github.com/user-attachments/assets/17cc90b9-9a6f-4506-8bb7-f59f71d17efb" />
+
+
+<img width="926" alt="image" src="https://github.com/user-attachments/assets/a928a7b2-dfea-41c7-9862-f8c024638f3a" />
+
+
+creating delta tables on this S3 data
+---
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/01bf0bdc-5f08-47d7-812f-998a9e3b1242" />
+
+<img width="901" alt="image" src="https://github.com/user-attachments/assets/bd32f67e-8755-4fec-9c9f-c503b232e65f" />
+
+
