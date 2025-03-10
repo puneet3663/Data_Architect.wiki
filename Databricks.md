@@ -110,3 +110,10 @@ creating delta tables on this S3 data
 more details are on pluralsight
 https://app.pluralsight.com/ilx/video-courses/785350b7-dcf9-4906-ae16-a3c6ff4afe75/58b6da7f-6c9c-4a04-8499-65a3c2b9a069/dec6d66e-039b-4f63-914f-970ed7b79cf5
 
+ML models on Azure Databricks
+---
+<img width="953" alt="image" src="https://github.com/user-attachments/assets/f71377c5-d76a-45d2-b061-101ff716c36f" />
+
+<img width="956" alt="image" src="https://github.com/user-attachments/assets/a3531054-1d2c-4977-a321-fe0b09aadb19" />
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/9b043a3b-16f0-4891-af57-999ed7c0ff8c" />
