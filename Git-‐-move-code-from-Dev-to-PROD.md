@@ -1,6 +1,6 @@
 git init
 
-git remote add origin <repository-URL>
+git remote add origin < repository-URL >
 
 git pull --rebase origin main
 
