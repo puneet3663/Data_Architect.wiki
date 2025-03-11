@@ -127,3 +127,32 @@ ALTER TABLE your_table SET TBLPROPERTIES ('delta.autoOptimize.optimizeWrite' = '
 
 <img width="548" alt="image" src="https://github.com/user-attachments/assets/873540ac-2cf9-4303-8262-9f872d1b6d1a" />
 
+Theoritical part
+---
+<img width="689" alt="image" src="https://github.com/user-attachments/assets/abbaa2bf-13b9-4aaa-ac06-598d28efaa04" />
+<img width="884" alt="image" src="https://github.com/user-attachments/assets/426eefb8-9017-423b-8a2a-ae0f3b911cb0" />
+
+<img width="888" alt="image" src="https://github.com/user-attachments/assets/ca251905-105e-424d-853f-0af5caa1c7ce" />
+
+
+<img width="940" alt="image" src="https://github.com/user-attachments/assets/b16777b8-5e2d-4092-a4e2-784e87ed0e61" />
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/b41592aa-81db-43d0-aea9-6e828081c95c" />
+<img width="950" alt="image" src="https://github.com/user-attachments/assets/c96c96bb-04cf-42c5-a9a8-a3169cfea7cf" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/ced5d92a-c281-43d8-ae3c-3ab24ee03d65" />
+
+create volume
+---
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/cd7981c9-b793-4408-b596-e69781aa390f" />
+
+<img width="410" alt="image" src="https://github.com/user-attachments/assets/8441905e-47d3-406c-a74f-f793c2905e2c" />
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/80f39387-e074-4052-90da-98b8e379e46d" />
+
+<img width="953" alt="image" src="https://github.com/user-attachments/assets/8a2d4bbd-5a74-4e6b-81e0-517d3211c670" />
+<img width="713" alt="image" src="https://github.com/user-attachments/assets/02cd4320-ff39-4304-96a5-d65674009bd6" />
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/79604b85-97aa-4635-b6f1-9c16bd79143f" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/f83628e3-999b-4b87-b715-d9da50cac86e" />
+
+
