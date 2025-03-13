@@ -2,6 +2,20 @@ Need to explore this channel where DataBricks videos are there
 
 **https://www.youtube.com/@easewithdata/videos**
  
+7. What is Databricks Runtime (DBR)?
+Answer:
+Databricks Runtime (DBR) is a preconfigured Spark runtime environment with optimizations for performance, security, and ML capabilities. It includes Apache Spark, MLflow, Delta Lake, and additional libraries.
+
+<img width="532" alt="image" src="https://github.com/user-attachments/assets/09ae42c3-0f09-4f64-87a0-9aa88d99a849" />
+
+<img width="419" alt="image" src="https://github.com/user-attachments/assets/2dfbf7d2-b753-49bc-89e0-9449e0355c77" />
+
+<img width="376" alt="image" src="https://github.com/user-attachments/assets/a5046042-80ee-4971-85b9-a810e9bb13a6" />
+
+<img width="568" alt="image" src="https://github.com/user-attachments/assets/bca1537d-3609-41d0-88b3-90a0463f2067" />
+
+<img width="551" alt="image" src="https://github.com/user-attachments/assets/7ffcd6a3-f1de-4e17-8571-46ddeb50fe52" />
+
 
 ![image](https://github.com/user-attachments/assets/c9d2c6db-4923-4b04-a0ed-d4855f763f54)
 
