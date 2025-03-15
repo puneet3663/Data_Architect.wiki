@@ -5,6 +5,8 @@ Refer this example, you will get each and everything
 where code is there:-
 [gitrepo](https://github.com/gursethi/Shared/tree/main/delta-live-table-sqlway)
 
+https://aboutdataai.com.au/2022/02/17/delta-live-tables-sql-way/
+
 
 <img width="952" alt="image" src="https://github.com/user-attachments/assets/3d1e6a13-d981-481a-8811-29d44d29a07b" />
 
