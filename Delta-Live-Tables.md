@@ -1,3 +1,8 @@
+Refer this example, you will get each and everything
+
+[link](https://github.com/puneet3663/projects_end_to_end/blob/main/delta%20live%20tables/DLT.sql) https://github.com/puneet3663/projects_end_to_end/blob/main/delta%20live%20tables/DLT.sql
+
+
 <img width="952" alt="image" src="https://github.com/user-attachments/assets/3d1e6a13-d981-481a-8811-29d44d29a07b" />
 
 <img width="897" alt="image" src="https://github.com/user-attachments/assets/05eb5116-88ca-472c-adc9-9ff528da63ee" />
