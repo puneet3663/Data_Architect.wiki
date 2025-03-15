@@ -2,6 +2,7 @@ Refer this example, you will get each and everything
 
 [link](https://github.com/puneet3663/projects_end_to_end/blob/main/delta%20live%20tables/DLT.sql) https://github.com/puneet3663/projects_end_to_end/blob/main/delta%20live%20tables/DLT.sql
 
+where code is there:-
 [gitrepo](https://github.com/gursethi/Shared/tree/main/delta-live-table-sqlway)
 
 
