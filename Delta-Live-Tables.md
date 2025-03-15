@@ -2,6 +2,8 @@ Refer this example, you will get each and everything
 
 [link](https://github.com/puneet3663/projects_end_to_end/blob/main/delta%20live%20tables/DLT.sql) https://github.com/puneet3663/projects_end_to_end/blob/main/delta%20live%20tables/DLT.sql
 
+[gitrepo](https://github.com/gursethi/Shared/tree/main/delta-live-table-sqlway)
+
 
 <img width="952" alt="image" src="https://github.com/user-attachments/assets/3d1e6a13-d981-481a-8811-29d44d29a07b" />
 
