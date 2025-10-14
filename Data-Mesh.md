@@ -1,5 +1,13 @@
 https://www.youtube.com/watch?v=M0iVfM3bAhw
 
+<img width="620" height="304" alt="image" src="https://github.com/user-attachments/assets/b63d51ba-c01a-43fa-9f68-b6e9eea4e5ee" />
+
+<img width="460" height="398" alt="image" src="https://github.com/user-attachments/assets/4a21c82e-99e8-4062-8663-dab99e5e3602" />
+
+<img width="518" height="407" alt="image" src="https://github.com/user-attachments/assets/448c74d4-1aaf-4535-a3f8-f7fbd70eadec" />
+
+**as a data steward CMO, he will tell the data engineer who can access which data. so data steward will control this**
+
 <img width="929" height="466" alt="image" src="https://github.com/user-attachments/assets/75e0c9bf-ad3c-4520-ac2b-4985db4c0e8a" />
 
 
