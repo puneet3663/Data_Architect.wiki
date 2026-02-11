@@ -1,3 +1,4 @@
+'''
 my_dbt_project/
 │
 ├── dbt_project.yml
